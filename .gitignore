@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Temporary files made by editors
+~$*
+
+# Files the program makes while running
+login_lock.txt
+exported_playlists.txt
+
+# The songs are copyrighted, so they stay on my computer only
+Music/*.mp3

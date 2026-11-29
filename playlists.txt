@@ -1,0 +1,26 @@
+# Playlist file for the Music Playlist Sorter (load it with option 1)
+# One song per line, in this order:   playlist | song name | singer | genre
+# Lines starting with # are notes and are ignored when the file is loaded.
+# The Jimmy Dludlu songs have real mp3 files in the Music folder, so they can be played.
+
+Road Trip | Africa | Toto | Rock
+Road Trip | Skokiaan | Jimmy Dludlu | Afro Jazz
+Road Trip | Blinding Lights | The Weeknd | Pop
+Road Trip | Jerusalema | Master KG | Afro House
+Road Trip | 21 Sunnyway | Jimmy Dludlu | Afro Jazz
+
+Jazz Evenings | Tote | Jimmy Dludlu | Afro Jazz
+Jazz Evenings | Grazing in the Grass | Hugh Masekela | Jazz
+Jazz Evenings | Skokiaan | Jimmy Dludlu | Afro Jazz
+Jazz Evenings | End of a love Affair | Jimmy Dludlu | Afro Jazz
+Jazz Evenings | Don't stop being kind | Jimmy Dludlu | Afro Jazz
+
+Morning Vibes | Pata Pata | Miriam Makeba | Afro Pop
+Morning Vibes | Shape of You | Ed Sheeran | Pop
+Morning Vibes | Blinding Lights | The Weeknd | Pop
+Morning Vibes | Pata Pata | Miriam Makeba | Afro Pop
+Morning Vibes | Bohemian Rhapsody | Queen | Rock
+
+Gym Mix | Eye of the Tiger | Survivor | Rock
+Gym Mix | Lose Yourself | Eminem | Hip Hop
+Gym Mix | Can't Hold Us | Macklemore and Ryan Lewis | Hip Hop

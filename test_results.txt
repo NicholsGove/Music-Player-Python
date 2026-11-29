@@ -1,0 +1,49 @@
+test_add_song_creates_new_playlist (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_add_song_to_existing_playlist (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_bad_new_value_leaves_song_unchanged (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_blank_values_keep_old_details (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_change_all_song_details (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_changing_missing_song_raises (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_empty_or_invalid_details_are_refused (test_playlist_system.TestAddAndChangeSongs) ... ok
+test_correct_details_log_in (test_playlist_system.TestAuthentication) ... ok
+test_lock_is_kept_after_restarting_the_program (test_playlist_system.TestAuthentication) ... ok
+test_locked_for_five_minutes_after_three_failures (test_playlist_system.TestAuthentication) ... ok
+test_password_is_case_sensitive (test_playlist_system.TestAuthentication) ... ok
+test_password_is_not_stored_in_plain_text (test_playlist_system.TestAuthentication) ... ok
+test_still_locked_just_before_five_minutes (test_playlist_system.TestAuthentication) ... ok
+test_success_resets_the_counter (test_playlist_system.TestAuthentication) ... ok
+test_unlocks_after_five_minutes (test_playlist_system.TestAuthentication) ... ok
+test_wrong_username_or_password_is_refused (test_playlist_system.TestAuthentication) ... ok
+test_load_sort_and_export_through_the_menu (test_playlist_system.TestConsoleSystem) ... ok
+test_login_screen_accepts_good_details (test_playlist_system.TestConsoleSystem) ... ok
+test_login_screen_locks_after_three_wrong_tries (test_playlist_system.TestConsoleSystem) ... ok
+test_menu_handles_wrong_input_without_crashing (test_playlist_system.TestConsoleSystem) ... ok
+test_menu_shows_friendly_message_for_unknown_playlist (test_playlist_system.TestConsoleSystem) ... ok
+test_duplicate_across_playlists_ignoring_capitals (test_playlist_system.TestDuplicates) ... ok
+test_duplicate_inside_one_playlist (test_playlist_system.TestDuplicates) ... ok
+test_no_duplicates_gives_empty_result (test_playlist_system.TestDuplicates) ... ok
+test_songs_that_are_not_duplicated_are_left_out (test_playlist_system.TestDuplicates) ... ok
+test_each_line_is_playlist_followed_by_its_songs (test_playlist_system.TestExport) ... ok
+test_empty_playlist_is_shown_clearly (test_playlist_system.TestExport) ... ok
+test_broken_lines_are_skipped_not_crashing (test_playlist_system.TestLoadingFile) ... ok
+test_file_saved_by_notepad_with_bom (test_playlist_system.TestLoadingFile) ... ok
+test_missing_file_raises_and_keeps_current_playlists (test_playlist_system.TestLoadingFile) ... ok
+test_playlists_and_songs_are_loaded (test_playlist_system.TestLoadingFile) ... ok
+test_finds_mp3_by_song_name (test_playlist_system.TestMusicPlayer) ... ok
+test_missing_music_folder_does_not_crash (test_playlist_system.TestMusicPlayer) ... ok
+test_unknown_or_empty_song_has_no_file (test_playlist_system.TestMusicPlayer) ... ok
+test_remove_missing_song_raises (test_playlist_system.TestRenameAndRemove) ... ok
+test_remove_playlist_removes_its_songs (test_playlist_system.TestRenameAndRemove) ... ok
+test_remove_song_from_named_playlist (test_playlist_system.TestRenameAndRemove) ... ok
+test_rename_missing_playlist_raises (test_playlist_system.TestRenameAndRemove) ... ok
+test_rename_playlist (test_playlist_system.TestRenameAndRemove) ... ok
+test_rename_to_existing_name_is_refused (test_playlist_system.TestRenameAndRemove) ... ok
+test_shuffle_changes_the_order (test_playlist_system.TestSortingAndShuffling) ... ok
+test_shuffle_keeps_the_same_songs (test_playlist_system.TestSortingAndShuffling) ... ok
+test_sort_playlists_by_name (test_playlist_system.TestSortingAndShuffling) ... ok
+test_sort_songs_in_each_playlist_ignoring_capitals (test_playlist_system.TestSortingAndShuffling) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.069s
+
+OK
